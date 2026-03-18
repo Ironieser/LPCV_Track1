@@ -1,0 +1,1 @@
+python run_full_pipeline_mobileclip.py --image_dataset_id d93gxwp07 --text_dataset_id d7oz0mol9

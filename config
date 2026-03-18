@@ -1,0 +1,5 @@
+# 本仓库 Python 环境配置（运行脚本时请使用此解释器）
+# Python interpreter for this workspace (use this when running Python scripts)
+
+python=/data/wangyang/sx/miniconda3/envs/vlm/bin/python
+conda_env=vlm

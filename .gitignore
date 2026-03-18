@@ -1,0 +1,59 @@
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dll
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE / OS
+.vscode/
+.idea/
+.cursor/
+.cursorignore
+.DS_Store
+Thumbs.db
+
+# Logs / runs / outputs
+logs/
+runs/
+*.log
+
+# Large datasets and annotations (do NOT push to GitHub)
+annotations/
+annotations_*.zip
+coco/
+image_info_test2014.zip
+image_info_test2017.zip
+
+# Local configs / secrets
+config.local.py
+local_config.py
+
+# Model weights & exported artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+exported_onnx_*/
+exported_onnx/
+exported_onnx_mobileclip/
+exported_onnx_mobileclip2_*/
+
+# Track1 sample outputs (large and not source)
+LPCV2025_Track1_Winning_Solution/output/
+LPCV2025_Track1_Winning_Solution/weight/
+
+# Personal / environment artifacts (do NOT push)
+Ywy1993062859/
+
+# Sample assets that can be large
+sample/images/
+sample/token_comparison/
+*.npy
